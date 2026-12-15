@@ -16,7 +16,7 @@
 
 
 
-## Support Remove Test
+## Support Remove Test (A2L)
 
 <b>0.2</b><br>
 Small: Hard<br>
@@ -74,9 +74,14 @@ Large: Very Easy<br>
 Underside Quality: Very Poor<br>
 
 
+Conclusion:<br>
+Small projects use higher top Z distance(>0.36mm), large projects use lower z distance (<0.36mm)<br>
+
+Notes:<br>
+The underside quality was only checked for large<br>
 
 ---
-<b>Overhang</b><br><br>
+<u><b>Overhang</b></u><br><br>
 <b>Flat</b> 
 ![Surface Flat](/assets/Surface.png)<br>
 0.20, 0.28, 0.32, 0.38
