@@ -1,4 +1,4 @@
-# Z Top Distance Support Test
+# Top Z Distance Support Test
 
 ## Setup
 1. Download and open the test bambu studio or preferred slicing software <br> https://makerworld.com/en/models/700778-support-removal-test-no-more-stuck-supports#profileId-631830
